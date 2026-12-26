@@ -4,104 +4,537 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Dra. Isabelly Moschini · Cirurgiã-Dentista</title>
-  <meta name="description" content="Odontologia e harmonização orofacial no Tatuapé e em Alphaville. Agende sua consulta pelo WhatsApp.">
-  <!-- Versão de teste: fora do Google. Tirar esta linha quando for o endereço definitivo. -->
+  <meta name="description" content="Odontologia e harmonização orofacial no Tatuapé e em Alphaville. Conheça a Dra. Isabelly Moschini e agende sua consulta.">
+  <!-- Rascunho: fora do Google. Tirar esta linha quando o site for aprovado. -->
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#3E4C3E">
+  <meta name="theme-color" content="#D6C6B8">
+  <meta property="og:type" content="website">
   <meta property="og:title" content="Dra. Isabelly Moschini · Cirurgiã-Dentista">
   <meta property="og:description" content="Odontologia e harmonização orofacial. Tatuapé e Alphaville.">
-  <!-- Imagem do link no WhatsApp. Ao trocar, usar outro nome de arquivo: o WhatsApp guarda a antiga. Manter abaixo de 300 KB. -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://isabellymoschini.github.io/">
-  <meta property="og:site_name" content="Dra. Isabelly Moschini">
-  <meta property="og:locale" content="pt_BR">
   <meta property="og:image" content="https://isabellymoschini.github.io/img/isabelly-moschini.jpg">
-  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Dra. Isabelly Moschini, cirurgiã-dentista">
-  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/icone.png" type="image/png">
   <link rel="apple-touch-icon" href="img/icone.png">
   <link rel="preload" href="fontes/cormorant.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="img/isabelly-2.webp" as="image">
-  <link rel="stylesheet" href="links.css?v=8">
+  <link rel="stylesheet" href="site.css?v=12">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
-  <!-- O "m" da logo, desenhado em vetor. -->
+<!-- A classe "rascunho" mostra as etiquetas do que falta enviar. Tirar a classe esconde todas. -->
+<body class="rascunho">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="m" viewBox="376 222 374 304"><path pathLength="1" d="M408 461C392 452 383 425 391 393C402 352 431 323 467 303C500 285 523 268 523 248C523 234 508 233 497 238C480 246 471 272 466 306L435 514C452 468 478 420 505 380C523 353 545 340 557 343C569 346 561 377 555 405C549 434 541 462 542 474C543 485 552 482 559 471C575 448 590 424 607 406C622 390 640 385 648 395C656 405 647 428 644 452C640 487 655 511 683 511C707 511 726 498 737 479"/></symbol>
   </svg>
+  <!-- ABERTURA: a tela verde se parte na curva dourada, como uma cortina. Toca ao abrir e ao recarregar; um toque pula. -->
+  <div class="amanhecer" aria-hidden="true">
+    <div class="pano cima tras"><svg class="orla" width="400" height="56" viewBox="0 0 400 56" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M0 34C60 6 130 2 200 24C270 46 330 54 400 20V0H0Z"/></svg></div><div class="pano baixo tras"><svg class="orla" width="400" height="56" viewBox="0 0 400 56" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M0 34C60 6 130 2 200 24C270 46 330 54 400 20V56H0Z"/></svg></div>
+    <div class="pano cima"><svg class="orla" width="400" height="56" viewBox="0 0 400 56" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M0 34C60 6 130 2 200 24C270 46 330 54 400 20V0H0Z"/></svg><svg class="risco" width="400" height="56" viewBox="0 0 400 56" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M0 34C60 6 130 2 200 24C270 46 330 54 400 20"/></svg></div><div class="pano baixo"><svg class="orla" width="400" height="56" viewBox="0 0 400 56" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M0 34C60 6 130 2 200 24C270 46 330 54 400 20V56H0Z"/></svg><svg class="risco" width="400" height="56" viewBox="0 0 400 56" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M0 34C60 6 130 2 200 24C270 46 330 54 400 20"/></svg></div>
+    <span class="facho"></span>
+  </div>
 
-  <!-- Abertura: a logo se escreve no verde, a luz entra e o "m" segue para o topo. Um toque pula. -->
-  <div class="amanhecer" aria-hidden="true" onclick="document.getAnimations().forEach(a=>{if(a.effect.getComputedTiming().iterations!==Infinity)a.finish()})"><i></i></div>
+  <div class="barra" aria-hidden="true"><i></i></div>
+
+  <header class="topo">
+    <a href="#inicio" aria-label="Início"><svg class="marca luz" width="62" height="50" aria-hidden="true"><use href="#m"/><g class="glint"><use href="#m"/><use href="#m"/><use href="#m"/><use href="#m"/><use href="#m"/><use href="#m"/></g></svg></a>
+    <a class="chama luz" href="#agendar">Agendar consulta</a>
+  </header>
 
   <main>
-    <!-- Primeira tela: foto inteira, nome e os botões -->
-    <header class="capa">
+    <section class="capa" id="inicio">
       <div class="foto" role="img" aria-label="Retrato da Dra. Isabelly Moschini"></div>
-      <svg class="marca" width="74" height="60" aria-hidden="true"><use href="#m"/></svg>
-      <p class="canto">CRO-SP 175847</p>
-
       <div class="texto">
         <h1><span class="n1"><span>Isabelly</span></span> <span class="n2"><span>Moschini</span></span></h1>
         <p class="etiqueta">Cirurgiã-dentista<i> · </i>Harmonização orofacial</p>
-
-        <!-- Para mudar a mensagem do WhatsApp, edite o texto depois de "text=". -->
-        <nav class="botoes" aria-label="Agendamento e links">
-        <a class="botao" target="_blank" rel="noopener" href="https://wa.me/5511946403090?text=Ol%C3%A1%2C%20Dra.%20Isabelly%21%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20agendar%20uma%20consulta%20em%20Alphaville.">
-          <svg class="icone" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5Z"/><path d="M9 9.2c.3 2.2 2.6 4.6 5.8 5.8l1.3-1.4-2.2-1.1-.9.7a5 5 0 0 1-2.2-2.2l.7-.9L10.4 8Z"/></svg>
-          <span><strong>Alphaville</strong><small>Agende pelo WhatsApp</small></span>
-          <svg class="seta" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg>
-        </a>
-        <a class="botao" target="_blank" rel="noopener" href="https://wa.me/5511946403090?text=Ol%C3%A1%2C%20Dra.%20Isabelly%21%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20agendar%20uma%20consulta%20no%20Tatuap%C3%A9.">
-          <svg class="icone" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5Z"/><path d="M9 9.2c.3 2.2 2.6 4.6 5.8 5.8l1.3-1.4-2.2-1.1-.9.7a5 5 0 0 1-2.2-2.2l.7-.9L10.4 8Z"/></svg>
-          <span><strong>Tatuapé</strong><small>Agende pelo WhatsApp</small></span>
-          <svg class="seta" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg>
-        </a>
-        <!-- Quando o site existir: trocar <div class="botao breve"> por <a class="botao" target="_blank" rel="noopener" href="ENDEREÇO">,
-             </div> por </a>, "Em breve" pelo texto de apoio e copiar a seta dos outros botões. -->
-        <div class="botao breve">
-          <svg class="icone" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2M12 3.4c2.4 2.4 3.6 5.3 3.6 8.6s-1.2 6.2-3.6 8.6c-2.4-2.4-3.6-5.3-3.6-8.6s1.2-6.2 3.6-8.6Z"/></svg>
-          <span><strong>Site</strong><small>Em breve</small></span>
-        </div>
-        </nav>
+        <p class="lema">O cuidado certo para o seu rosto e&nbsp;o&nbsp;seu&nbsp;sorriso.</p>
       </div>
-    </header>
+    </section>
 
-    <!-- Bloco claro: a curva com o fio dourado, as cores em movimento e a frase que se revela ao rolar -->
-    <section class="claro" id="mais">
+    <!-- SOBRE: vem antes de tudo, a pedido da Isabelly -->
+    <section class="sobre" id="sobre">
+      <div class="fundo" aria-hidden="true"><b class="o1"></b><b class="o2"></b><b class="o3"></b></div>
       <svg class="curva cel" width="390" height="56" viewBox="0 0 390 56" aria-hidden="true"><defs><path id="curva-c" pathLength="1" d="M0 40C58 10 116 4 178 22C246 42 306 48 390 8"/></defs><path class="papel" d="M0 40C58 10 116 4 178 22C246 42 306 48 390 8V57H0Z"/><path class="fio" pathLength="1" d="M0 40C58 10 116 4 178 22C246 42 306 48 390 8"/><g class="brilho"><use href="#curva-c"/><use href="#curva-c"/><use href="#curva-c"/><use href="#curva-c"/><use href="#curva-c"/><use href="#curva-c"/><use href="#curva-c"/><use href="#curva-c"/><use href="#curva-c"/><use href="#curva-c"/><use href="#curva-c"/><use href="#curva-c"/></g></svg>
       <svg class="curva pc" width="1440" height="84" viewBox="0 0 1440 84" aria-hidden="true"><defs><path id="curva-p" pathLength="1" d="M0 62C210 8 430 2 700 34C960 66 1190 74 1440 14"/></defs><path class="papel" d="M0 62C210 8 430 2 700 34C960 66 1190 74 1440 14V85H0Z"/><path class="fio" pathLength="1" d="M0 62C210 8 430 2 700 34C960 66 1190 74 1440 14"/><g class="brilho"><use href="#curva-p"/><use href="#curva-p"/><use href="#curva-p"/><use href="#curva-p"/><use href="#curva-p"/><use href="#curva-p"/><use href="#curva-p"/><use href="#curva-p"/><use href="#curva-p"/><use href="#curva-p"/><use href="#curva-p"/><use href="#curva-p"/></g></svg>
-      <!-- Convite para rolar: um pingente no fio dourado -->
-      <a class="desce" href="#mais" aria-label="Ver mais"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5.5 13 12 19.5 18.5 13"/></svg></a>
+      <a class="desce" href="#sobre" aria-label="Ver mais"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5.5 13 12 19.5 18.5 13"/></svg></a>
+      <div class="caixa duas">
+        <div class="quadro" data-m="retrato"><span class="aro luz" aria-hidden="true"></span><div class="retrato"><img src="img/retrato.webp?v=3" width="1179" height="1497" loading="lazy" alt="Dra. Isabelly Moschini de blusa de gola alta"></div></div>
+        <div>
+          <p class="etiqueta ouro" data-m="sobe">Sobre mim</p>
+          <h2 data-m="titulo">Muito prazer, <em>Isa Moschini.</em></h2>
+          <p data-m="sobe" data-ler>Cirurgiã-dentista com atuação em odontologia e harmonização orofacial. Acredito que a beleza está no equilíbrio, na saúde e nos detalhes que tornam cada sorriso e cada rosto únicos.</p>
+          <p data-m="sobe" data-ler>Meu propósito é cuidar de cada paciente de forma individualizada, unindo conhecimento, técnica e sensibilidade estética. Na odontologia, valorizo a saúde, a função e a preservação do sorriso. Na harmonização orofacial, busco realçar a beleza natural, respeitando proporções e características individuais.</p>
+          <p data-m="sobe" data-ler>Mais do que transformar, acredito em valorizar o que cada pessoa tem de melhor, com leveza, naturalidade e cuidado em cada etapa.</p>
+          <dl>
+            <div data-m="linha"><dt>Registro</dt><dd>CRO-SP 175847</dd></div>
+            <div data-m="linha"><dt>Atendimento</dt><dd>Tatuapé e Alphaville</dd></div>
+            <div class="formacao" data-m="linha"><dt>Formação</dt><dd><ul>
+              <li>Especialização em Harmonização Orofacial</li>
+              <li>Full face, bioestimuladores e microagulhamento<small>Instituto Prospere</small></li>
+              <li>Imersão em preenchimento labial e toxina botulínica</li>
+              <li>Mentoria em preenchimento labial</li>
+              <li>Atualização em endodontia</li>
+            </ul></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- VÍDEO: sem texto embaixo e sem som, a pedido dela. Dez segundos em laço, montados a partir do vídeo da clínica. -->
+    <div class="dupla">
+    <section class="filme" aria-label="A Dra. Isabelly em atendimento">
+      <div class="video" data-m="cinema">
+        <video src="video/isabelly.mp4" poster="video/capa.webp" width="648" height="1008" muted loop playsinline preload="metadata" aria-label="Dra. Isabelly preparando, avaliando e atendendo pacientes no consultório"></video>
+        <button type="button" class="pausa" aria-label="Pausar o vídeo"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path class="ii" d="M8 5v14M16 5v14"/><path class="tri" d="M8 5l11 7-11 7Z"/></svg></button>
+      </div>
+    </section>
+
+    <!-- FRASE: uma só, sem texto de apoio, a pedido dela -->
+    <section class="claro">
       <div class="fundo" aria-hidden="true"><b class="o1"></b><b class="o2"></b><b class="o3"></b><b class="o4"></b></div>
-      <h2 class="frase"><span class="p" style="--i:0">Cada</span> <span class="p" style="--i:1">rosto</span> <span class="p" style="--i:2">pede</span> <span class="p ouro" style="--i:3">um</span> <span class="p ouro" style="--i:4">olhar</span> <span class="p ouro" style="--i:5">só</span> <span class="p ouro" style="--i:6">seu.</span></h2>
-      <p class="apoio">Odontologia e harmonização orofacial no Tatuapé e em Alphaville.</p>
+      <h2 class="frase" data-m="frase"><span class="p" style="--i:0">Cada</span> <span class="p" style="--i:1">rosto</span> <span class="p" style="--i:2">pede</span> <span class="p ouro" style="--i:3">um</span> <span class="p ouro" style="--i:4">olhar</span> <span class="p ouro" style="--i:5">só</span> <span class="p ouro" style="--i:6">seu.</span></h2>
+    </section>
+    </div>
+
+    <!-- PROCEDIMENTOS: foto e explicação juntas, sem lista repetida, a pedido dela. Para usar uma foto,
+         trocar os dois <svg> de dentro de .cena por <img src="..." alt="..."> e apagar a etiqueta "falta".
+         A foto entra no mesmo efeito: a moldura cresce e a imagem sobe com a curva dourada.
+         O texto pode ser trocado à vontade: quem tem "data-ler" acende sozinho, palavra por palavra. -->
+    <section class="faz" id="procedimentos">
+      <div class="caixa">
+        <h2 data-m="titulo">O que <em>eu faço</em></h2>
+        <div class="cards">
+        <article class="card" data-m="card">
+          <div class="cena real lado"><img src="img/procedimentos/full-face.webp" width="860" height="1080" alt="Antes e depois de um full face, de frente" loading="lazy" decoding="async"><span class="selo antes">Antes</span><span class="selo depois">Depois</span></div>
+          <div class="dito"><h3><i class="luz">01</i>Full face</h3>
+          <p data-ler>Planejamento facial personalizado realizado com preenchedores à base de ácido hialurônico, buscando harmonizar os contornos, proporções e volumes do rosto, valorizando a beleza individual e preservando a naturalidade.</p></div>
+        </article>
+        <article class="card" data-m="card">
+          <div class="cena real pilha"><img src="img/procedimentos/botox.webp" width="900" height="1126" alt="Antes e depois da toxina botulínica na testa" loading="lazy" decoding="async"><span class="selo antes">Antes</span><span class="selo depois">Depois</span></div>
+          <div class="dito"><h3><i class="luz">02</i>Toxina botulínica (Botox)</h3>
+          <p data-ler>Realizado com toxina botulínica, suaviza linhas de expressão e previne a formação de rugas, proporcionando uma aparência mais leve e descansada, sem perder a naturalidade.</p></div>
+        </article>
+        <article class="card" data-m="card">
+          <div class="cena real"><img src="img/procedimentos/preenchimento-labial.webp" width="900" height="1125" alt="Lábios depois do preenchimento" loading="lazy" decoding="async"></div>
+          <div class="dito"><h3><i class="luz">03</i>Preenchimento labial</h3>
+          <p data-ler>Realizado com ácido hialurônico, valoriza o formato dos lábios, proporcionando definição, hidratação e volume na medida certa, respeitando a harmonia facial.</p></div>
+        </article>
+        <article class="card" data-m="card">
+          <div class="cena real troca"><img src="img/procedimentos/bioestimulador-1.webp" width="880" height="1100" alt="Seringas de bioestimulador de colágeno" loading="lazy" decoding="async"><img src="img/procedimentos/bioestimulador-2.webp" width="880" height="1100" alt="Caixas de bioestimulador de colágeno" loading="lazy" decoding="async"></div>
+          <div class="dito"><h3><i class="luz">04</i>Bioestimulador de colágeno</h3>
+          <p data-ler>Realizado com substâncias bioestimuladoras, como ácido poli-L-láctico ou hidroxiapatita de cálcio, estimula a produção natural de colágeno, melhorando a firmeza, elasticidade e qualidade da pele de forma gradual.</p></div>
+        </article>
+        <article class="card" data-m="card">
+          <div class="cena real"><img src="img/procedimentos/microagulhamento.webp" width="674" height="842" alt="Microagulhamento sendo feito no rosto" loading="lazy" decoding="async"></div>
+          <div class="dito"><h3><i class="luz">05</i>Microagulhamento</h3>
+          <p data-ler>Procedimento realizado com dispositivo de microagulhas associado à técnica de Drug Delivery, que permite a permeação de ativos específicos na pele, selecionados de acordo com as necessidades individuais, auxiliando no tratamento de manchas, acne, textura, viço e sinais de envelhecimento.</p></div>
+        </article>
+        <article class="card" data-m="card">
+          <div class="cena real"><img src="img/procedimentos/limpeza.webp" width="900" height="1125" alt="Limpeza dental em andamento" loading="lazy" decoding="async"></div>
+          <div class="dito"><h3><i class="luz">06</i>Limpeza dental</h3>
+          <p data-ler>Realizada com ultrassom odontológico, instrumentos específicos e pasta profilática, remove placa bacteriana, tártaro e resíduos acumulados, contribuindo para a saúde gengival e manutenção de um sorriso saudável.</p></div>
+        </article>
+        <article class="card" data-m="card">
+          <div class="cena real pilha"><img src="img/procedimentos/clareamento.webp" width="900" height="1126" alt="Antes e depois do clareamento dental" loading="lazy" decoding="async"><span class="selo antes">Antes</span><span class="selo depois">Depois</span></div>
+          <div class="dito"><h3><i class="luz">07</i>Clareamento dental</h3>
+          <p data-ler>Realizado com géis clareadores à base de peróxido de carbamida, promove dentes mais claros e um sorriso iluminado, reduzindo manchas e pigmentações sem perder a naturalidade.</p></div>
+        </article>
+        </div>
+        <p class="outros" data-m="sobe" data-ler>Precisa de restauração ou de outro tratamento odontológico? <em>Também faço.</em> Começamos por uma avaliação, para ver o que o seu caso pede.</p>
+        <a class="linha" data-m="sobe" href="#agendar">Agendar avaliação <svg class="seta" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></a>
+      </div>
+    </section>
+
+    <!-- COMO EU TRABALHO: já inclui planejamento individual, naturalidade e segurança, a pedido dela -->
+    <section class="como" id="como" data-m="painel">
+      <div class="caixa duas">
+        <div><h2 data-m="titulo">Como eu <em>trabalho</em></h2><p class="guia" data-m="sobe">Atendimento humanizado, da primeira conversa ao retorno.</p></div>
+        <ol data-m="trilha">
+        <li data-m="passo"><i class="luz">01</i><div><h3>Acolhimento</h3><p data-ler>Você conta o que incomoda e o que deseja, sem pressa. Primeiro eu escuto, depois sugiro.</p></div></li>
+        <li data-m="passo"><i class="luz">02</i><div><h3>Planejamento individual</h3><p data-ler>Nenhum rosto é igual. O plano nasce da sua avaliação e só inclui o que faz sentido para você.</p></div></li>
+        <li data-m="passo"><i class="luz">03</i><div><h3>Procedimento com segurança</h3><p data-ler>Explico cada etapa antes de começar e sigo os protocolos de segurança do início ao fim.</p></div></li>
+        <li data-m="passo"><i class="luz">04</i><div><h3>Resultado com naturalidade</h3><p data-ler>A ideia é você se olhar no espelho e se reconhecer. E o acompanhamento continua depois.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- RESULTADOS: só entram fotos com autorização por escrito do paciente (TCLE), com o nome e o CRO dela. -->
+    <section class="casos" id="resultados">
+      <div class="caixa"><h2 data-m="titulo">Alguns <em>resultados</em></h2></div>
+      <div class="trilho" data-m="faixa" tabindex="0" role="region" aria-label="Resultados, passam sozinhos; segure para parar">
+       <div class="fita">
+        <figure class="caso"><div class="par"><div class="cena real"><img src="img/resultados/full-face-1-antes.webp" width="810" height="720" alt="Full face: antes" loading="lazy" decoding="async" draggable="false"><span class="selo">Antes</span></div><div class="cena real"><img src="img/resultados/full-face-1-depois.webp" width="810" height="720" alt="Full face: depois" loading="lazy" decoding="async" draggable="false"><span class="selo">Depois</span></div></div><figcaption><strong>Full face</strong><small>Dra. Isabelly Moschini · CRO-SP 175847</small></figcaption></figure>
+        <figure class="caso"><div class="par"><div class="cena real"><img src="img/resultados/labial-1-antes.webp" width="810" height="720" alt="Preenchimento labial: antes" loading="lazy" decoding="async" draggable="false"><span class="selo">Antes</span></div><div class="cena real"><img src="img/resultados/labial-1-depois.webp" width="810" height="720" alt="Preenchimento labial: depois" loading="lazy" decoding="async" draggable="false"><span class="selo">Depois</span></div></div><figcaption><strong>Preenchimento labial</strong><small>Dra. Isabelly Moschini · CRO-SP 175847</small></figcaption></figure>
+        <figure class="caso"><div class="par"><div class="cena real"><img src="img/resultados/botox-1-antes.webp" width="810" height="720" alt="Toxina botulínica (Botox): antes" loading="lazy" decoding="async" draggable="false"><span class="selo">Antes</span></div><div class="cena real"><img src="img/resultados/botox-1-depois.webp" width="810" height="720" alt="Toxina botulínica (Botox): depois" loading="lazy" decoding="async" draggable="false"><span class="selo">Depois</span></div></div><figcaption><strong>Toxina botulínica (Botox)</strong><small>Dra. Isabelly Moschini · CRO-SP 175847</small></figcaption></figure>
+        <figure class="caso"><div class="par"><div class="cena real"><img src="img/resultados/labial-2-antes.webp" width="810" height="720" alt="Preenchimento labial: antes" loading="lazy" decoding="async" draggable="false"><span class="selo">Antes</span></div><div class="cena real"><img src="img/resultados/labial-2-depois.webp" width="810" height="720" alt="Preenchimento labial: depois" loading="lazy" decoding="async" draggable="false"><span class="selo">Depois</span></div></div><figcaption><strong>Preenchimento labial</strong><small>Dra. Isabelly Moschini · CRO-SP 175847</small></figcaption></figure>
+        <figure class="caso"><div class="par"><div class="cena real"><img src="img/resultados/botox-2-antes.webp" width="810" height="720" alt="Toxina botulínica (Botox): antes" loading="lazy" decoding="async" draggable="false"><span class="selo">Antes</span></div><div class="cena real"><img src="img/resultados/botox-2-depois.webp" width="810" height="720" alt="Toxina botulínica (Botox): depois" loading="lazy" decoding="async" draggable="false"><span class="selo">Depois</span></div></div><figcaption><strong>Toxina botulínica (Botox)</strong><small>Dra. Isabelly Moschini · CRO-SP 175847</small></figcaption></figure>
+        <figure class="caso"><div class="par"><div class="cena real"><img src="img/resultados/labial-3-antes.webp" width="810" height="720" alt="Preenchimento labial: antes" loading="lazy" decoding="async" draggable="false"><span class="selo">Antes</span></div><div class="cena real"><img src="img/resultados/labial-3-depois.webp" width="810" height="720" alt="Preenchimento labial: depois" loading="lazy" decoding="async" draggable="false"><span class="selo">Depois</span></div></div><figcaption><strong>Preenchimento labial</strong><small>Dra. Isabelly Moschini · CRO-SP 175847</small></figcaption></figure>
+        <figure class="caso"><div class="par"><div class="cena real"><img src="img/resultados/full-face-2-antes.webp" width="810" height="720" alt="Full face: antes" loading="lazy" decoding="async" draggable="false"><span class="selo">Antes</span></div><div class="cena real"><img src="img/resultados/full-face-2-depois.webp" width="810" height="720" alt="Full face: depois" loading="lazy" decoding="async" draggable="false"><span class="selo">Depois</span></div></div><figcaption><strong>Full face</strong><small>Dra. Isabelly Moschini · CRO-SP 175847</small></figcaption></figure>
+       </div>
+      </div>
+      <div class="comando passa" data-m="sobe">
+        <button type="button" class="volta" aria-label="Resultado anterior"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M10.5 6.5 5 12l5.5 5.5"/></svg></button>
+        <button type="button" class="para" aria-label="Parar os resultados"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path class="ii" d="M9 6.5v11M15 6.5v11"/><path class="tri" d="M9 6.5v11l9-5.5z"/></svg></button>
+        <button type="button" class="vai" aria-label="Próximo resultado"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></button>
+      </div>
+    </section>
+
+    <!-- COMENTÁRIOS: trechos literais das avaliações do Google, com o nome como aparece lá.
+         Passam sozinhos e também com o dedo. Para incluir outro, copiar um <blockquote>; o resto se ajusta.
+         A quantidade de avaliações não aparece, de propósito. -->
+    <section class="vozes" id="comentarios">
+      <div class="caixa"><h2 data-m="titulo">O que <em>dizem de mim</em></h2></div>
+      <div class="roda" data-m="roda" role="region" aria-roledescription="carrossel" aria-label="Comentários de pacientes">
+        <div class="falas" tabindex="0">
+          <blockquote><div><span class="estrelas luz" role="img" aria-label="5 estrelas">★★★★★</span><p>“Ficou muito natural, preservou as características do meu rosto”</p><footer>Talita Guedes</footer></div></blockquote>
+          <blockquote><div><span class="estrelas luz" role="img" aria-label="5 estrelas">★★★★★</span><p>“Excelente profissional, gostei do atendimento e do serviço, muito atenciosa”</p><footer>Mayara Alves</footer></div></blockquote>
+          <blockquote><div><span class="estrelas luz" role="img" aria-label="5 estrelas">★★★★★</span><p>“Adoro meus dentes branquinhos e ela tem a mão suuuper levinha!”</p><footer>André Asaoka</footer></div></blockquote>
+          <blockquote><div><span class="estrelas luz" role="img" aria-label="5 estrelas">★★★★★</span><p>“Amei o preenchimento. Profissional incrível e atenciosa!”</p><footer>Gabrielly Moschini</footer></div></blockquote>
+        </div>
+        <div class="comando">
+          <button type="button" class="volta" aria-label="Comentário anterior"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M10.5 6.5 5 12l5.5 5.5"/></svg></button>
+          <span class="tempo" aria-hidden="true"><i></i></span>
+          <button type="button" class="vai" aria-label="Próximo comentário"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></button>
+        </div>
+      </div>
+      <p class="fonte" data-m="sobe"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Dra.%20Isabelly%20Moschini&amp;query_place_id=ChIJt_qA37SYsgYRRdWT0hMVl2M">Leia estes comentários no Google</a></p>
+    </section>
+
+    <section class="agenda" id="agendar">
+      <div class="caixa">
+        <p class="etiqueta" data-m="sobe">Agende sua consulta</p>
+        <h2 class="lados" data-m="lados"><span>Onde fica melhor</span> <em>para você?</em></h2>
+        <p class="guia" data-m="sobe">A primeira conversa é para entender o que você procura.</p>
+        <!-- Para mudar a mensagem do WhatsApp, edite o texto depois de "text=". -->
+        <div class="botoes">
+          <a class="botao" data-m="botao" target="_blank" rel="noopener" href="https://wa.me/5511946403090?text=Ol%C3%A1%2C%20Dra.%20Isabelly%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta%20em%20Alphaville."><svg class="icone" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5Z"/><path d="M9 9.2c.3 2.2 2.6 4.6 5.8 5.8l1.3-1.4-2.2-1.1-.9.7a5 5 0 0 1-2.2-2.2l.7-.9L10.4 8Z"/></svg><span><strong>Alphaville</strong><small>Agende pelo WhatsApp</small></span><svg class="seta" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></a>
+          <a class="botao" data-m="botao" target="_blank" rel="noopener" href="https://wa.me/5511946403090?text=Ol%C3%A1%2C%20Dra.%20Isabelly%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta%20no%20Tatuap%C3%A9."><svg class="icone" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5Z"/><path d="M9 9.2c.3 2.2 2.6 4.6 5.8 5.8l1.3-1.4-2.2-1.1-.9.7a5 5 0 0 1-2.2-2.2l.7-.9L10.4 8Z"/></svg><span><strong>Tatuapé</strong><small>Agende pelo WhatsApp</small></span><svg class="seta" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></a>
+          <a class="botao" data-m="botao" target="_blank" rel="noopener" href="https://www.instagram.com/dra.isamoschini/"><svg class="icone" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.8" y="3.8" width="16.4" height="16.4" rx="4.6"/><circle cx="12" cy="12" r="3.8"/><path d="M16.7 7.3h.01"/></svg><span><strong>Instagram</strong><small>@dra.isamoschini</small></span><svg class="seta" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <svg class="marca" width="74" height="60" aria-hidden="true"><use href="#m"/></svg>
+  <footer class="fim">
+    <svg class="marca luz" data-m="marca" width="70" height="57" aria-hidden="true"><use href="#m"/><g class="glint"><use href="#m"/><use href="#m"/><use href="#m"/><use href="#m"/><use href="#m"/><use href="#m"/></g></svg>
     <p class="assina">Dra. <em>Isabelly Moschini</em></p>
     <p class="etiqueta">Cirurgiã-dentista<i> · </i>CRO-SP 175847</p>
   </footer>
 
   <script>
-    // Ao rolar: as duas linhas do nome se afastam e a frase aparece palavra por palavra.
     const raiz = document.documentElement, calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!calmo) {
-      const frase = document.querySelector('.frase'), lim = v => Math.min(1, Math.max(0, v));
-      let pedido = 0;
-      const rolar = () => {
-        pedido = 0;
-        const fim = scrollY + innerHeight >= raiz.scrollHeight - 4;
-        raiz.style.setProperty('--s', lim(scrollY / innerHeight).toFixed(4));
-        raiz.style.setProperty('--p', fim ? 1 : lim((innerHeight * .92 - frase.getBoundingClientRect().top) / (innerHeight * .42)).toFixed(4));
-      };
-      const pede = () => { if (!pedido) pedido = requestAnimationFrame(rolar); };
-      addEventListener('scroll', pede, { passive: true }); addEventListener('resize', pede); rolar();
+    // Abertura: toca ao abrir e, um pouco mais rápida, ao recarregar. Um toque pula. Quem volta pelo botão "voltar" não vê de novo.
+    const abertura = document.querySelector('.amanhecer');
+    const pular = () => document.getAnimations().forEach(a => { if (a.timeline === document.timeline && a.effect.getComputedTiming().iterations !== Infinity) a.finish(); });
+    abertura.addEventListener('click', pular);
+    {
+      const jeito = (performance.getEntriesByType('navigation')[0] || {}).type;
+      if (jeito === 'back_forward' || location.hash) requestAnimationFrame(pular);
+      else if (!calmo) {
+        // poeira dourada que se solta da linha quando ela se abre
+        for (let i = 0; i < 18; i++) {
+          const g = document.createElement('b'), r = Math.random;
+          g.style.cssText = `left:${(4 + i * 5.3 + r() * 3).toFixed(1)}%;--t:${(2 + r() * 3.5).toFixed(1)}px;--dx:${(r() * 90 - 45).toFixed(0)}px;--dy:${((i % 2 ? -1 : 1) * (70 + r() * 210)).toFixed(0)}px;--a:${(1.55 + r() * .4).toFixed(2)}s`;
+          abertura.append(g);
+        }
+        if (jeito === 'reload') requestAnimationFrame(() => document.getAnimations().forEach(a => { if (a.timeline === document.timeline && a.effect.getComputedTiming().iterations !== Infinity && a.animationName) a.playbackRate = 1.35; }));
+      }
     }
+
+    // Títulos: cada palavra vira uma peça, para surgirem uma a uma.
+    document.querySelectorAll('[data-m=titulo]').forEach(el => {
+      let i = 0;
+      const partir = no => [...no.childNodes].forEach(f => {
+        if (f.nodeType !== 3) return partir(f);
+        const pedaco = document.createDocumentFragment();
+        f.data.split(/(\s+)/).forEach(t => {
+          if (!t.trim()) return pedaco.append(t);
+          const s = document.createElement('span'); s.className = 'w'; s.style.setProperty('--i', i++); s.append(document.createElement('span')); s.firstChild.textContent = t; pedaco.append(s);
+        });
+        f.replaceWith(pedaco);
+      });
+      partir(el);
+    });
+
+    // Leitura: cada palavra de um texto com data-ler vira uma peça, que acende conforme a rolagem.
+    const textos = calmo ? [] : [...document.querySelectorAll('[data-ler]')].map(el => {
+      const palavras = [];
+      const partir = no => [...no.childNodes].forEach(f => {
+        if (f.nodeType !== 3) return partir(f);
+        const pedaco = document.createDocumentFragment();
+        f.data.split(/(\s+)/).forEach(t => {
+          if (!t.trim()) return pedaco.append(t);
+          const s = document.createElement('span'); s.className = 'l'; s.textContent = t; palavras.push(s); pedaco.append(s);
+        });
+        f.replaceWith(pedaco);
+      });
+      partir(el);
+      // começa quando o texto chega a esta altura da tela (1 = pé) e termina um pouco depois
+      const [de, dura] = el.closest('ol') ? [.68, .13] : el.closest('.sobre') ? [.74, .12] : [.86, .3];
+      return { el, palavras, de, dura, lidas: 0 };
+    });
+
+    // Animações de rolagem. A rolagem continua livre: nada trava nem pula.
+    // Aqui só se troca a classe de cada bloco (data-m): "on" quando ele chega, "passou" quando sai por cima.
+    // O movimento fica no CSS, com transform e opacity, que a placa de vídeo do celular faz sozinha.
+    // Não ligar animação a cada passo da rolagem: foi o que causou travadas na primeira versão.
+    const CHEGA = { passo: .8, frase: .78, card: .84, roda: .84, cinema: .84 }; // altura da tela em que a peça começa a entrar (1 = pé da tela)
+    const topo = document.querySelector('.topo'), capa = document.querySelector('.capa'), barra = document.querySelector('.barra i'), trilha = document.querySelector('ol');
+    const lim = v => Math.min(1, Math.max(0, v)), nativo = !calmo && CSS.supports('animation-timeline: scroll()');
+    const pecas = [...document.querySelectorAll('[data-m]')].filter(el => el !== trilha).map(el => ({ el, tipo: el.dataset.m, estado: 0 }));
+    const focos = [...document.querySelectorAll('ol li, .dito')].map(el => ({ el, passo: el.matches('li'), foco: false }));
+    let escuros = [], fioA = -1;
+    let tela = 0, fim = 1, altCapa = 0, quadroR = 0, rolou = 0;
+    const altura = el => { let v = 0; for (; el; el = el.offsetParent) v += el.offsetTop; return v; };
+    const medir = () => {
+      // clientHeight não muda quando a barra de endereço do celular some ou volta; innerHeight mudaria e daria um pulo
+      tela = raiz.clientHeight; fim = Math.max(1, raiz.scrollHeight - tela); altCapa = capa.offsetHeight;
+      pecas.forEach(p => {
+        const svg = p.el.offsetParent === undefined, r = svg && p.el.getBoundingClientRect();
+        const t = svg ? r.top + scrollY : altura(p.el), alt = svg ? r.height : p.el.offsetHeight;
+        p.entra = Math.min(t - tela * (CHEGA[p.tipo] || .88), fim - 90); p.volta = Math.min(p.entra - 20, t - tela * .98);
+        p.sai = p.tipo === 'painel' ? Infinity : t + alt - 100; p.retoma = p.sai - 36;
+      });
+      textos.forEach(x => { x.topo = altura(x.el); x.alt = x.el.offsetHeight; });
+      focos.forEach(x => { x.alt = x.el.offsetHeight; x.meio = altura(x.el) + x.alt / 2; });
+      // trechos escuros da página: neles o vidro do topo escurece e a logo clareia
+      escuros = ['.como', '.agenda', '.fim'].map(s => { const el = document.querySelector(s), a = altura(el); return [a, a + el.offsetHeight]; });
+      if (raiz.clientWidth < 860) escuros.push([125, altCapa]);
+    };
+    const pintar = () => {
+      quadroR = 0;
+      const y = scrollY;
+      topo.classList.toggle('cheio', y > 40); topo.classList.toggle('escuro', escuros.some(([a, b]) => y + 36 > a && y + 36 < b));
+      if (!nativo) { barra.style.transform = 'translateX(' + (lim(y / fim) * 100 - 100).toFixed(2) + '%)'; if (!calmo && y < altCapa * 1.1) capa.parentElement.style.setProperty('--s', lim(y / tela).toFixed(3)); }
+      if (calmo) return;
+      for (const p of pecas) {
+        const e = p.estado, novo = y > (e === 2 ? p.retoma : p.sai) ? 2 : y > (e ? p.volta : p.entra) ? 1 : 0;
+        if (novo === e) continue;
+        p.estado = novo;
+        p.el.classList.toggle('on', novo > 0); p.el.classList.toggle('passou', novo === 2);
+      }
+      // leitura: só mexe nas palavras que mudaram; a mais nova fica dourada
+      for (const x of textos) {
+        const n = x.palavras.length, k = Math.round(lim((y + tela * x.de - x.topo) / (x.alt + tela * x.dura)) * n);
+        if (k === x.lidas) continue;
+        for (let i = Math.min(k, x.lidas); i < Math.max(k, x.lidas); i++) x.palavras[i].classList.toggle('lida', i < k);
+        if (x.agora) x.agora.classList.remove('agora');
+        x.agora = k > 0 && k < n ? x.palavras[k - 1] : null;
+        if (x.agora) x.agora.classList.add('agora');
+        x.lidas = k;
+      }
+      // foco: o passo mais perto do meio da tela salta; os outros recuam
+      const meio = y + tela * .52; let perto = null;
+      for (const x of focos) { x.dist = Math.abs(x.meio - meio); if (x.passo && x.dist < tela * .24 && (!perto || x.dist < perto.dist)) perto = x; }
+      for (const x of focos) {
+        const v = x.passo ? x === perto : x.dist < tela * .2 + x.alt / 2;
+        if (v !== x.foco) { x.foco = v; x.el.classList.toggle('foco', v); }
+      }
+      const l = focos.filter(x => x.passo), fio = l.filter(x => x.meio - x.alt / 2 < meio).length / l.length;
+      if (fio !== fioA) { fioA = fio; trilha.style.setProperty('--fio', fio); }
+    };
+    const pede = () => { rolou = performance.now(); if (!quadroR) quadroR = requestAnimationFrame(pintar); };
+    const refaz = () => { medir(); pede(); };
+    let largA = 0, altA = 0;
+    addEventListener('scroll', pede, { passive: true });
+    addEventListener('resize', () => { if (raiz.clientWidth === largA && raiz.clientHeight === altA) return; largA = raiz.clientWidth; altA = raiz.clientHeight; refaz(); });
+    new ResizeObserver(refaz).observe(document.body); if (document.fonts) document.fonts.ready.then(refaz);
+    if (calmo) raiz.classList.remove('js');
+    medir(); pintar();
+
+    // Ondas e reflexos só se mexem enquanto estão na tela.
+    const vivos = new Set(), vida = new IntersectionObserver(l => l.forEach(e => { e.target.classList.toggle('viva', e.isIntersecting); e.isIntersecting ? vivos.add(e.target) : vivos.delete(e.target); }));
+    document.querySelectorAll('.fundo, .curva, .botoes, .luz, .desce, .troca').forEach(e => vida.observe(e));
+
+    // Toque: uma luz dourada nasce sob o dedo. Se foi um toque de verdade, e não rolagem, abre também um anel.
+    // São dois elementos fixos, reaproveitados: criar um a cada toque pesava no começo da rolagem.
+    if (!calmo) {
+      const luzinha = (tipo, de, brilho, duration) => {
+        const g = document.createElement('span'); g.className = 'toque ' + tipo; document.body.append(g);
+        let a = null;
+        return e => {
+          const p = `translate(${e.clientX}px, ${e.clientY}px) `;
+          if (a) a.cancel();
+          a = g.animate([{ transform: p + `scale(${de})`, opacity: brilho[0] }, { opacity: 1, offset: .25 }, { transform: p + 'scale(1)', opacity: 0 }], { duration, easing: 'cubic-bezier(.2, .7, .3, 1)' });
+        };
+      };
+      const halo = luzinha('halo', .25, [0], 650), anel = luzinha('anel', .12, [1], 750);
+      addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' && e.isPrimary) halo(e); }, { passive: true });
+      addEventListener('click', e => { if (e.detail && !e.target.closest('.amanhecer')) anel(e); });
+    }
+
+    // Mouse, só no computador: um ponto dourado, um anel que vem atrás e uma luz suave. O anel abre no que é clicável.
+    if (!calmo && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      const cria = (classe, dentro = '') => { const el = document.createElement('div'); el.className = 'rato ' + classe; el.setAttribute('aria-hidden', 'true'); el.innerHTML = dentro; document.body.append(el); return el; };
+      const luz = cria('clarao'), anel = cria('argola', '<i><svg width="58" height="20" viewBox="0 0 58 20"><path d="M9 4 3 10l6 6M49 4l6 6-6 6"/></svg></i>'), ponto = cria('ponto', '<i></i>');
+      const pos = (el, x, y) => { el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`; };
+      let mx = 0, my = 0, ax = 0, ay = 0, lx = 0, ly = 0, antes = 0, laco = 0;
+      const seguir = agora => {
+        const passou = Math.min(50, agora - antes); antes = agora;
+        const a = 1 - Math.exp(-passou / 70), b = 1 - Math.exp(-passou / 210);
+        ax += (mx - ax) * a; ay += (my - ay) * a; lx += (mx - lx) * b; ly += (my - ly) * b;
+        pos(anel, ax, ay); pos(luz, lx, ly);
+        laco = Math.abs(mx - lx) + Math.abs(my - ly) > .4 ? requestAnimationFrame(seguir) : 0;
+      };
+      const ler = alvo => {
+        if (!alvo || !alvo.closest) return;
+        const tipo = alvo.closest('a, button, video') ? 'toca' : alvo.closest('.falas, .trilho') ? 'puxa' : alvo.closest('.cena, .quadro') ? 'olha' : '';
+        raiz.dataset.rato = tipo; raiz.classList.toggle('rato-claro', !!alvo.closest('.como, .agenda, .fim, .video, .topo.escuro'));
+      };
+      addEventListener('pointermove', e => {
+        if (e.pointerType !== 'mouse') return;
+        mx = e.clientX; my = e.clientY; pos(ponto, mx, my);
+        if (!raiz.classList.contains('com-rato')) { raiz.classList.add('com-rato'); ax = lx = mx; ay = ly = my; ler(e.target); }
+        if (!laco) { antes = performance.now(); laco = requestAnimationFrame(seguir); }
+      }, { passive: true });
+      addEventListener('pointerover', e => { if (e.pointerType === 'mouse') ler(e.target); }, { passive: true });
+      addEventListener('pointerdown', e => { e.pointerType === 'mouse' ? raiz.classList.add('rato-aperta') : raiz.classList.remove('com-rato'); }, { passive: true });
+      ['pointerup', 'pointercancel', 'blur'].forEach(k => addEventListener(k, () => raiz.classList.remove('rato-aperta')));
+      raiz.addEventListener('pointerleave', () => raiz.classList.remove('com-rato'));
+    }
+
+    // Vídeo: só roda enquanto está na tela. Sem som, para o celular deixar começar sozinho.
+    {
+      const filme = document.querySelector('.video video'), botao = document.querySelector('.pausa');
+      let parado = calmo;
+      const estado = () => { botao.classList.toggle('parado', filme.paused); botao.setAttribute('aria-label', filme.paused ? 'Reproduzir o vídeo' : 'Pausar o vídeo'); };
+      const tocar = () => { filme.muted = true; const r = filme.play(); if (r) r.catch(estado); };
+      ['play', 'pause'].forEach(k => filme.addEventListener(k, estado));
+      const alterna = () => { parado = !filme.paused; parado ? filme.pause() : tocar(); };
+      botao.onclick = alterna; filme.onclick = alterna;
+      new IntersectionObserver(l => { l[0].isIntersecting && !parado ? tocar() : filme.pause(); }, { threshold: .15 }).observe(filme);
+      estado();
+    }
+
+    // Resultados: passam sozinhos, em volta sem emenda, como um letreiro. Segurar para; arrastar leva; soltar com
+    // impulso desliza. Em velocidade constante quem move é o navegador (fluido); o script só entra nas mudanças de ritmo.
+    {
+      const trilho = document.querySelector('.trilho'), fita = trilho.querySelector('.fita'), reais = [...fita.children], n = reais.length;
+      const [volta, para, vai] = document.querySelectorAll('.passa button');
+      const RITMO = 48; // pontos por segundo
+      let passo = 1, volume = 1;
+      const medirFita = () => { passo = reais[1].getBoundingClientRect().left - reais[0].getBoundingClientRect().left; volume = passo * n; }; // com as casas decimais, para a volta não ter degrau
+      if (calmo) { // quem pediu menos movimento: faixa parada, que rola com o dedo ou com as setas
+        para.remove(); medirFita();
+        const rolar = d => trilho.scrollBy({ left: d * passo, behavior: 'instant' });
+        volta.onclick = () => rolar(-1); vai.onclick = () => rolar(1);
+      } else {
+        trilho.classList.add('letreiro');
+        let anda = null, pos = 0, vel = 0, quadro = 0, antes = 0, segue = 0, visivel = false, preso = false, mouse = false, foco = false, parado = false, chegou = false, pausa = 0;
+        const querAndar = () => visivel && !preso && !mouse && !foco && !parado && performance.now() >= pausa;
+        const onde = () => anda.effect.getComputedTiming().progress * volume;
+        const por = p => { pos = ((p % volume) + volume) % volume; anda.currentTime = pos / RITMO * 1000; };
+        const montar = () => {
+          const p = anda ? pos / volume : 0, correndo = anda && anda.playState === 'running', q = correndo ? onde() / volume : p;
+          medirFita();
+          const faltam = Math.ceil(trilho.clientWidth / passo) + 1;
+          while (fita.children.length < n + faltam) { const k = reais[(fita.children.length - n) % n].cloneNode(true); k.setAttribute('aria-hidden', 'true'); fita.append(k); }
+          if (anda) anda.cancel();
+          anda = fita.animate([{ transform: 'translate3d(0,0,0)' }, { transform: `translate3d(${-volume}px,0,0)` }], { duration: volume / RITMO * 1000, iterations: Infinity });
+          anda.pause(); por(q * volume); if (correndo) anda.play();
+        };
+        const parar = () => { if (anda.playState === 'running') { pos = onde(); vel = RITMO; anda.pause(); por(pos); } };
+        // muda de ritmo aos poucos: acelera até o passo de cruzeiro ou desacelera até parar
+        const pulso = agora => {
+          const dt = Math.min(.05, (agora - antes) / 1000); antes = agora; quadro = 0;
+          if (preso || segue) return;
+          const alvo = querAndar() ? RITMO : 0;
+          vel += (alvo - vel) * (1 - Math.exp(-dt / .42)); por(pos + vel * dt);
+          if (Math.abs(vel - alvo) > 1.2) return girar();
+          vel = alvo;
+          if (alvo) anda.play(); else { const falta = pausa - performance.now(); if (falta > 0) setTimeout(acordar, falta + 20); }
+        };
+        const girar = () => { if (!quadro) quadro = requestAnimationFrame(pulso); };
+        const acordar = () => { if (querAndar() && anda.playState === 'running') return; parar(); antes = performance.now(); girar(); };
+        const ir = d => { // setas: um caso por vez
+          parar(); cancelAnimationFrame(segue); vel = 0; pausa = performance.now() + 3200;
+          const de = pos, ate = (d > 0 ? Math.floor(pos / passo + .35) + 1 : Math.ceil(pos / passo - .35) - 1) * passo, t0 = performance.now();
+          const leva = t => { const k = Math.min(1, Math.max(0, (t - t0) / 650)); por(de + (ate - de) * (1 - (1 - k) ** 3)); if (k < 1) segue = requestAnimationFrame(leva); else { segue = 0; acordar(); } };
+          segue = requestAnimationFrame(leva);
+        };
+        volta.onclick = () => ir(-1); vai.onclick = () => ir(1);
+        para.onclick = () => { parado = !parado; pausa = 0; para.classList.toggle('parado', parado); para.setAttribute('aria-label', parado ? 'Voltar a passar os resultados' : 'Parar os resultados'); acordar(); };
+        let x0 = 0, p0 = 0, ult = 0, tUlt = 0, andou = 0;
+        trilho.addEventListener('pointerdown', e => {
+          if (e.button) return;
+          parar(); cancelAnimationFrame(segue); segue = 0; preso = true; vel = 0; andou = 0; x0 = ult = e.clientX; p0 = pos; tUlt = performance.now();
+          trilho.setPointerCapture(e.pointerId); trilho.classList.add('puxa');
+        });
+        trilho.addEventListener('pointermove', e => {
+          if (!preso) return;
+          const t = performance.now(), dt = Math.max(1, t - tUlt); por(p0 - (e.clientX - x0));
+          vel = vel * .6 - (e.clientX - ult) / dt * 1000 * .4; ult = e.clientX; tUlt = t; andou = Math.max(andou, Math.abs(e.clientX - x0));
+        });
+        ['pointerup', 'pointercancel'].forEach(k => trilho.addEventListener(k, () => {
+          if (!preso) return;
+          preso = false; trilho.classList.remove('puxa');
+          if (performance.now() - tUlt > 90 || andou < 6) vel = 0;
+          vel = Math.max(-1800, Math.min(1800, vel)); pausa = performance.now() + (andou < 6 ? 500 : 2200); acordar();
+        }));
+        trilho.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { mouse = true; acordar(); } });
+        trilho.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') { mouse = false; acordar(); } });
+        trilho.addEventListener('focus', () => { foco = trilho.matches(':focus-visible'); if (foco) acordar(); });
+        trilho.addEventListener('blur', () => { if (foco) { foco = false; acordar(); } });
+        trilho.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); ir(e.key === 'ArrowRight' ? 1 : -1); } });
+        montar();
+        let largo = trilho.clientWidth;
+        new ResizeObserver(() => { if (trilho.clientWidth !== largo) { largo = trilho.clientWidth; parar(); montar(); acordar(); } }).observe(trilho);
+        // as fotos são preparadas um pouco antes de aparecer, para não falhar no meio do movimento
+        new IntersectionObserver((l, o) => { if (l[0].isIntersecting) { o.disconnect(); fita.querySelectorAll('img').forEach(f => { f.loading = 'eager'; f.decode().catch(() => {}); }); } }, { rootMargin: '1200px 0px' }).observe(trilho);
+        new IntersectionObserver(l => {
+          visivel = l[0].isIntersecting; raiz.classList.toggle('passando', visivel); // reflexos e vidro do topo descansam: o letreiro tem prioridade
+          if (visivel && !chegou) { chegou = true; por(volume - 262); vel = 620; } // entrada: chega embalado e assenta no ritmo
+          acordar();
+        }, { threshold: .12 }).observe(trilho);
+      }
+    }
+
+    // Comentários: passam sozinhos, param quando alguém toca e dão a volta sem emenda (há uma cópia em cada ponta).
+    {
+      const roda = document.querySelector('.roda'), pista = roda.querySelector('.falas'), fio = roda.querySelector('.tempo i');
+      const reais = [...pista.children], n = reais.length, TEMPO = 6500;
+      const copia = el => { const k = el.cloneNode(true); k.setAttribute('aria-hidden', 'true'); return k; };
+      pista.prepend(copia(reais[n - 1])); pista.append(copia(reais[0]));
+      const todos = [...pista.children];
+      let em = 1, larg = 1, espera = 0, relogio = null, visivel = false, preso = false, foco = false;
+      const saltar = i => { em = i; pista.style.scrollSnapType = 'none'; pista.scrollTo({ left: i * larg, behavior: 'instant' }); pista.style.scrollSnapType = ''; esmaecer(); };
+      const ir = i => { em = i; pista.scrollTo({ left: i * larg, behavior: calmo ? 'instant' : 'smooth' }); };
+      const esmaecer = () => { const p = pista.scrollLeft / larg; todos.forEach((el, i) => el.style.setProperty('--d', Math.max(-1, Math.min(1, i - p)).toFixed(3))); };
+      const contar = () => {
+        if (relogio) { relogio.onfinish = null; relogio.cancel(); relogio = null; }
+        if (calmo || !visivel || preso || foco) return;
+        relogio = fio.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: TEMPO, fill: 'forwards' });
+        relogio.onfinish = () => ir(em + 1);
+      };
+      const assentou = () => {
+        if (preso) return;
+        em = Math.round(pista.scrollLeft / larg);
+        if (em < 1) saltar(n); else if (em > n) saltar(1);
+        contar();
+      };
+      pista.addEventListener('scroll', () => { esmaecer(); clearTimeout(espera); espera = setTimeout(assentou, 160); }, { passive: true });
+      const ajustar = () => { larg = pista.clientWidth || 1; saltar(Math.min(n, Math.max(1, em))); };
+      new ResizeObserver(ajustar).observe(pista);
+      roda.querySelector('.vai').onclick = () => ir(Math.min(n + 1, em + 1));
+      roda.querySelector('.volta').onclick = () => ir(Math.max(0, em - 1));
+      // No celular o dedo já arrasta; no computador, o mouse também puxa.
+      let x0 = 0, s0 = 0;
+      pista.addEventListener('touchstart', () => { preso = true; contar(); }, { passive: true });
+      ['touchend', 'touchcancel'].forEach(k => pista.addEventListener(k, () => { preso = false; clearTimeout(espera); espera = setTimeout(assentou, 160); }));
+      pista.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button) return; preso = true; contar(); x0 = e.clientX; s0 = pista.scrollLeft; pista.setPointerCapture(e.pointerId); pista.classList.add('puxa'); });
+      pista.addEventListener('pointermove', e => { if (pista.classList.contains('puxa')) pista.scrollLeft = s0 - (e.clientX - x0); });
+      ['pointerup', 'pointercancel'].forEach(k => pista.addEventListener(k, e => {
+        if (!pista.classList.contains('puxa')) return;
+        pista.classList.remove('puxa'); preso = false;
+        const d = e.clientX - x0, i = Math.round(s0 / larg);
+        ir(Math.abs(d) > 50 ? i - Math.sign(d) : i); clearTimeout(espera); espera = setTimeout(assentou, 700);
+      }));
+      pista.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); ir(Math.min(n + 1, Math.max(0, em + (e.key === 'ArrowRight' ? 1 : -1)))); } });
+      roda.addEventListener('focusin', e => { foco = e.target.matches(':focus-visible'); contar(); });
+      roda.addEventListener('focusout', () => { foco = false; contar(); });
+      new IntersectionObserver(l => { visivel = l[0].isIntersecting; contar(); }, { threshold: .4 }).observe(roda);
+      ajustar();
+    }
+
     // Reflexo dourado: no Android acompanha a inclinação do celular; no iPhone isso abriria um aviso, então lá passa sozinho.
     if (!calmo) {
       const GRAUS = 30; // graus de inclinação para a luz atravessar o texto uma vez
@@ -109,7 +542,8 @@
       const passo = () => {
         const falta = alvo - luz;
         luz = Math.abs(falta) > 1.5 ? alvo : luz + falta * .12;
-        raiz.style.setProperty('--luz', (luz - Math.floor(luz)).toFixed(4));
+        // só nas peças que brilham e estão na tela, e nunca durante a rolagem: ela tem prioridade
+        if (performance.now() - rolou > 160 && !raiz.classList.contains('passando')) vivos.forEach(el => { if (!el.classList.contains('fundo')) el.style.setProperty('--luz', (luz - Math.floor(luz)).toFixed(3)); });
         quadro = Math.abs(falta) > .001 ? requestAnimationFrame(passo) : 0;
       };
       addEventListener('deviceorientation', e => {
